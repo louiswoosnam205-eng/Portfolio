@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+</head>
+<body>
+    <form>
+        <H2>Inscription a la formation</H2>
+
+        <!-- groupe 1-->
+         <fieldset>
+            <legend>informations personnelles</legend>
+
+
+            <label>civilite * :</label>
+            <select required>
+                <option value="">Choisir</option>
+
+                <option>M.</option>
+                <option>Mme.</option>
+                <option>Autre</option>
+
+        </select>
+
+        <label>Nom * :</label>
+        <input type="text" minlength="2" required>
+
+         <label>Prenom * :</label>
+        <input type="text" minlength="2" required>
+
+        <label>Date de naissance * :</label>
+        <input type="date" max="2008-01-01" required>
+         </fieldset>
+
+         <!-- Groupes 2 -->
+          <fieldset>
+            <legend>Coordonnees</legend>
+
+            
+             <label>Email * :</label>
+        <input type="email" minlength="2" required>
+
+         <label>Telephone * :</label>
+        <input type="tel" 
+        pattern="/[0-9]{8}"
+        placeholder="+509" required>
+
+        <label>Ville * :</label>
+        <input type="text"  required>
+
+         <label>Pays * :</label>
+        <select  required>
+            <option>haiti</option>
+        </select>
+
+
+          </fieldset>
+
+         <!-- groupe 3-->
+          <fieldset>
+            <legend>Formation</legend>
+
+            <label>Formation choisie * :</label>
+          
+          <select required>
+            <option>HTML/CSS</option>
+                <option>Javascript</option>
+                <option>React</option>
+                <option>Pack complet</option>
+
+          </select>
+
+          <label>Niveau actuel * :</label>
+
+          <div class="radio-group">
+            <input type="radio" name="Niveau"> Debutant
+            <input type="radio" name="Niveau"> Intermediaires
+            <input type="radio" name="nav"> Avance
+          </div>
+
+          <label> Date debut souhaitee</label>
+          <input type="" required>
+
+          <label>Motivation</label>
+          <texterea rows="10"  maxlength="500"></texterea>
+          </fieldset>
+
+          <!--groupe 4 -->
+          <fieldset>
+            <legend>Options</legend>
+
+            <label>Modalite * :</label>
+
+            <div class="radio-group">
+                <input type="radio" name="modalite" reqired> Presentiel
+                <input type="radio" name="modalite"> En lignne
+                <input type="radio" name="modalite"> Hybride
+            </div>
+
+            <label>Horaires preferes :</label>
+            <div clas="checkbox-group">
+              Matin  <input type="checkbox">
+         Apres-midi          <input type="checkbox">
+             Soir   <input type="checkbox">
+
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox">
+            </div>
+
+            </fieldset>
+
+          
+             
+          <!--Groupes 5 -->
+          <fieldset>
+            <legend>Validation</legend>
+
+            <div class="checkbox-group">
+                <input type="checkbox" required>
+                j'accepte les conditions generales *
+            
+            </div>
+            <button type="submit">
+                Valider mon inscription
+
+            </button>
+
+            <button type="reset">
+                Effacer
+
+            </button>
+          </fieldset>
+    </form>
+    
+</body>
+</html>
